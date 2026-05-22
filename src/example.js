@@ -1,11 +1,10 @@
-// Example file with intentional linting violations
-
-const unusedVariable = "I am never used"
-const message = "Hello, World!"
+// Example file with intentional linting violations to demonstrate the workflow
+var unusedVariable = "this variable is never used"
+const message = "Hello, world!"
 
 function greet(name) {
     console.log("Greeting: " + name)
-    return "Hi, " + name
+    return "Welcome, " + name
 }
 
 greet("Developer")

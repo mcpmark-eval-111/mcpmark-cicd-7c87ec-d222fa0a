@@ -8,9 +8,10 @@ on:
 
 jobs:
   lint:
+    name: Run ESLint
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout code
         uses: actions/checkout@v4
 
       - name: Setup Node.js
